@@ -1,0 +1,310 @@
+:root {
+  --pwa-blur: 8px;
+}
+
+body.pwa-on.pwa-chats #pane-side [role=listitem],
+body.pwa-on.pwa-chats #pane-side [role=row] {
+  filter: blur(var(--pwa-blur)) !important;
+  transition: filter .15s ease !important;
+}
+
+body.pwa-on.pwa-chats #pane-side [role=listitem]:hover,
+body.pwa-on.pwa-chats #pane-side [role=listitem]:hover *,
+body.pwa-on.pwa-chats #pane-side [role=row]:hover,
+body.pwa-on.pwa-chats #pane-side [role=row]:hover * {
+  filter: none !important;
+}
+
+body.pwa-on.pwa-pics #pane-side img,
+body.pwa-on.pwa-pics #pane-side svg,
+body.pwa-on.pwa-pics [data-pwa-pic='1'] {
+  filter: blur(var(--pwa-blur)) !important;
+  transition: filter .15s ease !important;
+}
+
+body.pwa-on.pwa-pics #pane-side [role=listitem]:hover img,
+body.pwa-on.pwa-pics #pane-side [role=listitem]:hover svg,
+body.pwa-on.pwa-pics #pane-side [role=row]:hover img,
+body.pwa-on.pwa-pics #pane-side [role=row]:hover svg,
+body.pwa-on.pwa-pics [data-pwa-pic='1']:hover,
+body.pwa-on.pwa-pics [data-pwa-pic='1']:hover * {
+  filter: none !important;
+}
+
+body.pwa-on.pwa-names [data-pwa-name='1'] {
+  filter: blur(var(--pwa-blur)) !important;
+  transition: filter .15s ease !important;
+}
+
+body.pwa-on.pwa-names #pane-side [role=listitem]:hover [data-pwa-name='1'],
+body.pwa-on.pwa-names #pane-side [role=row]:hover [data-pwa-name='1'],
+body.pwa-on.pwa-names [data-pwa-name='1']:hover,
+body.pwa-on.pwa-names [data-pwa-name='1']:hover * {
+  filter: none !important;
+}
+
+body.pwa-on.pwa-messages #main .message-in .copyable-text,
+body.pwa-on.pwa-messages #main .message-out .copyable-text,
+body.pwa-on.pwa-messages #main div[data-pre-plain-text],
+body.pwa-on.pwa-messages #main .message-in span.selectable-text,
+body.pwa-on.pwa-messages #main .message-out span.selectable-text,
+body.pwa-on.pwa-messages #main div[data-testid=quoted-message] {
+  filter: blur(var(--pwa-blur)) !important;
+  transition: filter .15s ease !important;
+}
+
+body.pwa-on.pwa-messages #main [role=row]:hover .copyable-text,
+body.pwa-on.pwa-messages #main [role=row]:hover div[data-pre-plain-text],
+body.pwa-on.pwa-messages #main [role=row]:hover span.selectable-text,
+body.pwa-on.pwa-messages #main [role=row]:hover div[data-testid=quoted-message],
+body.pwa-on.pwa-messages #main .message-in:hover .copyable-text,
+body.pwa-on.pwa-messages #main .message-in:hover div[data-pre-plain-text],
+body.pwa-on.pwa-messages #main .message-in:hover span.selectable-text,
+body.pwa-on.pwa-messages #main .message-out:hover .copyable-text,
+body.pwa-on.pwa-messages #main .message-out:hover div[data-pre-plain-text],
+body.pwa-on.pwa-messages #main .message-out:hover span.selectable-text,
+body.pwa-on.pwa-messages #main div[data-pre-plain-text]:hover,
+body.pwa-on.pwa-messages #main div[data-pre-plain-text]:hover *,
+body.pwa-on.pwa-messages #main span.selectable-text:hover,
+body.pwa-on.pwa-messages #main div[data-testid=quoted-message]:hover {
+  filter: none !important;
+}
+
+body.pwa-on.pwa-media [data-pwa-file='1'],
+body.pwa-on.pwa-media #main img:not([data-pwa-pic='1']),
+body.pwa-on.pwa-media #main video,
+body.pwa-on.pwa-media #main canvas,
+body.pwa-on.pwa-media #main div[style*='background-image']:not([data-pwa-pic='1']) {
+  filter: blur(calc(var(--pwa-blur) * 1.4)) !important;
+  transition: filter .15s ease !important;
+}
+
+body.pwa-on.pwa-media [data-pwa-file='1']:hover,
+body.pwa-on.pwa-media [data-pwa-file='1']:hover *,
+body.pwa-on.pwa-media #main img:not([data-pwa-pic='1']):hover,
+body.pwa-on.pwa-media #main video:hover,
+body.pwa-on.pwa-media #main canvas:hover,
+body.pwa-on.pwa-media #main div[style*='background-image']:not([data-pwa-pic='1']):hover,
+body.pwa-on.pwa-media #main div[role=button]:hover > img:not([data-pwa-pic='1']),
+body.pwa-on.pwa-media #main div[role=button]:hover > div[style*='background-image']:not([data-pwa-pic='1']),
+body.pwa-on.pwa-media #main div[role=button]:hover > video,
+body.pwa-on.pwa-media #main div[role=button]:hover > canvas {
+  filter: none !important;
+}
+
+body.pwa-on.pwa-input footer div[contenteditable=true] {
+  filter: blur(calc(var(--pwa-blur) * 0.7)) !important;
+  transition: filter .15s ease !important;
+}
+
+body.pwa-on.pwa-input footer div[contenteditable=true]:hover,
+body.pwa-on.pwa-input footer div[contenteditable=true]:focus,
+body.pwa-on.pwa-input footer div[contenteditable=true]:focus-within {
+  filter: none !important;
+}
+
+body.pwa-on.pwa-nodelay * {
+  transition: none !important;
+}
+
+#pwa-toast {
+  position: fixed;
+  top: 14px;
+  right: 18px;
+  z-index: 999999;
+  background: #075e54;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-family: system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .25);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease;
+}
+
+#pwa-toast.show {
+  opacity: 1;
+}
+
+#pwa-lock {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  background: rgba(7, 94, 84, .95);
+  backdrop-filter: blur(24px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, sans-serif;
+}
+
+#pwa-lock-box {
+  background: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  width: 295px;
+  text-align: center;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, .35);
+}
+
+#pwa-lock-box h3 {
+  margin: 0 0 6px;
+  color: #075e54;
+  font-size: 18px;
+}
+
+#pwa-lock-box p {
+  margin: 0 0 12px;
+  color: #667781;
+  font-size: 12px;
+}
+
+#pwa-lock-box input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d7db;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+#pwa-lock-box button {
+  width: 100%;
+  padding: 10px;
+  background: #00a884;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+#pwa-lock-box small {
+  display: block;
+  margin-top: 10px;
+  color: #8696a0;
+  font-size: 10px;
+}
+
+#pwa-seller-bar {
+  position: fixed;
+  top: 12px;
+  right: 155px;
+  z-index: 99990;
+  background: #fff;
+  border: 1px solid #d1d7db;
+  border-radius: 20px;
+  padding: 4px 8px;
+  display: none;
+  align-items: center;
+  gap: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .12);
+  font-family: system-ui, sans-serif;
+  font-size: 11px;
+}
+
+.pwa-pill {
+  border: none;
+  border-radius: 12px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #f0f2f5;
+  color: #54656f;
+}
+
+.pwa-pill.act-order {
+  background: #fef08a;
+  color: #854d0e;
+}
+
+.pwa-pill.act-paid {
+  background: #bbf7d0;
+  color: #166534;
+}
+
+.pwa-pill.act-sent {
+  background: #bfdbfe;
+  color: #1e40af;
+}
+
+.pwa-pill.has-note {
+  background: #e7fce8;
+  color: #075e54;
+  border: 1px solid #00a884;
+}
+
+#pwa-note-pop {
+  position: fixed;
+  top: 100px;
+  right: 18px;
+  z-index: 99991;
+  background: #fff;
+  border: 1px solid #d1d7db;
+  border-radius: 10px;
+  padding: 10px;
+  width: 240px;
+  display: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .18);
+  font-family: system-ui, sans-serif;
+}
+
+#pwa-note-pop textarea {
+  width: 100%;
+  height: 62px;
+  border: 1px solid #d1d7db;
+  border-radius: 6px;
+  padding: 6px;
+  font-size: 12px;
+  box-sizing: border-box;
+  resize: none;
+  margin: 6px 0;
+}
+
+.pwa-tag-badge {
+  display: inline-block;
+  margin-left: 5px;
+  padding: 1px 6px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 700;
+  vertical-align: middle;
+}
+
+body.pwa-on.pwa-pics #main header:hover [data-pwa-pic='1'],
+body.pwa-on.pwa-names #main header:hover [data-pwa-name='1'],
+body.pwa-on.pwa-names #main header:hover [data-pwa-name='1'] * {
+  filter: none !important;
+}
+
+/* Panic Mode: hard blur without hover reveal, keeping UI interactive */
+body.pwa-panic [role=listitem],
+body.pwa-panic [role=row],
+body.pwa-panic #main .copyable-text,
+body.pwa-panic #main div[data-pre-plain-text],
+body.pwa-panic #main span.selectable-text,
+body.pwa-panic [data-pwa-pic='1'],
+body.pwa-panic [data-pwa-name='1'],
+body.pwa-panic [data-pwa-file='1'],
+body.pwa-panic #main img,
+body.pwa-panic #main video,
+body.pwa-panic #main canvas {
+  filter: blur(22px) !important;
+}
+
+body.pwa-panic [role=listitem]:hover,
+body.pwa-panic [role=listitem]:hover *,
+body.pwa-panic [role=row]:hover,
+body.pwa-panic [role=row]:hover *,
+body.pwa-panic #main header:hover [data-pwa-pic='1'],
+body.pwa-panic #main header:hover [data-pwa-name='1'],
+body.pwa-panic #main header:hover [data-pwa-name='1'] * {
+  filter: blur(22px) !important;
+}

@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Privacy WA - Chat Blur and Quick Reply",
+  "version": "1.2.5",
+  "description": "Instant WhatsApp Web privacy blur with Alt+X panic shortcut, granular media/chat controls, and 1-click quick replies.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://web.whatsapp.com/*"
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "run_at": "document_idle",
+      "matches": [
+        "https://web.whatsapp.com/*"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}
